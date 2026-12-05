@@ -56,7 +56,6 @@
 
 | Project | Domain | Key Highlights |
 | :--- | :--- | :--- |
-### ☁️ AWS & Cloud Security Projects
 | **[AWS IAM Security Audit](https://github.com/Shubham-Akbari/aws-iam-security-audit)** |`AWS IAM`, `PowerShell`, `Security Audit` | Automated IAM audit using Credential Report, Access Analyzer & Policy Simulator to detect and remediate missing MFA and excess admin privileges. | 
 | **[AWS Serverless CRUD API](https://github.com/Shubham-Akbari/aws-serverless-api)** |`API Gateway`, `AWS Lambda`, `Python`, `DynamoDB` | Serverless REST API built with API Gateway, Lambda, and DynamoDB following least-privilege IAM principles. | 
 | **[Auto-Scaling EC2 Setup](https://github.com/Shubham-Akbari/Auto-Scaling-EC2-Setup)** |`AWS EC2`, `ALB`, `Auto Scaling`, `CloudWatch` | High-availability web infrastructure using EC2 Auto Scaling, Application Load Balancer (ALB), and CloudWatch CPU target tracking. | 
