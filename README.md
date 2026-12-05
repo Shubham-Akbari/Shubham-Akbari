@@ -56,6 +56,11 @@
 
 | Project | Domain | Key Highlights |
 | :--- | :--- | :--- |
+### ☁️ AWS & Cloud Security Projects
+| **[AWS IAM Security Audit](https://github.com/Shubham-Akbari/aws-iam-security-audit)** |`AWS IAM`, `PowerShell`, `Security Audit` | Automated IAM audit using Credential Report, Access Analyzer & Policy Simulator to detect and remediate missing MFA and excess admin privileges. | 
+| **[AWS Serverless CRUD API](https://github.com/Shubham-Akbari/aws-serverless-api)** |`API Gateway`, `AWS Lambda`, `Python`, `DynamoDB` | Serverless REST API built with API Gateway, Lambda, and DynamoDB following least-privilege IAM principles. | 
+| **[Auto-Scaling EC2 Setup](https://github.com/Shubham-Akbari/Auto-Scaling-EC2-Setup)** |`AWS EC2`, `ALB`, `Auto Scaling`, `CloudWatch` | High-availability web infrastructure using EC2 Auto Scaling, Application Load Balancer (ALB), and CloudWatch CPU target tracking. | 
+| **[AWS Static Web Hosting](https://github.com/Shubham-Akbari/aws-static-web-hosting)** | `Amazon S3`, `HTML5`, `CSS3`, `AWS` | Static website deployment on Amazon S3 (`ap-south-1`) configured with custom bucket policies and public read access. |
 | [Network Infrastructure Monitoring Lab](https://github.com/Shubham-Akbari/network-infrastructure-monitoring-lab) | NOC & Monitoring | Virtual NOC & Linux monitoring lab using PRTG (SNMP/HTTP), Prometheus & Grafana with simulated outage detection & RCA |
 | **[DevSecOps CI/CD Gatekeeper](https://github.com/Shubham-Akbari/devsecops-security-gate)** | `DevSecOps` | Shift-left CI/CD pipeline using GitHub Actions, Gitleaks & Checkov to detect hardcoded secrets and Terraform misconfigurations |
 | **[aws-devsecops-s3-drift-remediation](https://github.com/Shubham-Akbari/aws-devsecops-s3-drift-remediation)** |`Python`, `AWS`, `Lambda`, `S3`, `CloudTrail`, `EventBridge`, `SNS` | Real-time AWS guardrail that detects S3 Block Public Access drift, auto-remediates via Lambda, and sends SNS alerts. | 
