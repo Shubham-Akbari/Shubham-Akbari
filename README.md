@@ -69,6 +69,7 @@
 | **[Terraform AWS VPC](https://github.com/Shubham-Akbari/Terraform_VPC)** | `Cloud / IaC` | Multi-tier AWS VPC with public/private subnets, Internet Gateway & custom route tables |
 | **[AWS Serverless Portfolio](https://github.com/Shubham-Akbari/AWS_Serverless_Portfolio)** | `Serverless / AWS` | Contact-form backend using S3, HTTP API Gateway, Python Lambda, DynamoDB & least-privilege IAM |
 | **[Network Security Topology](https://github.com/Shubham-Akbari/Network-Security-Topology)** | `Cisco Security` | Packet Tracer labs for Standard/Extended ACLs, NAT/PAT, Port Security, AAA & Firewalls |
+| **[Networking Topologies](https://github.com/Shubham-Akbari/Networking-Topologies)** | `Cisco Packet Tracer` | 12 hands-on labs covering IP addressing, VLANs, VTP, EtherChannel, static/dynamic routing (OSPF), Web/DNS/DHCP, wireless & Telnet |
 | **[Footprinting & Scanning Report](https://github.com/Shubham-Akbari/w2-footprinting-scanning-report)** | `Reconnaissance` | Active/passive recon (WHOIS, DNSRecon, WhatWeb, Wafw00f) & Nmap/Zenmap scanning |
 
 ---
